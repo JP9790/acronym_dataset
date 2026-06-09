@@ -1,0 +1,27 @@
+# Source meshes in stl_files/ → ACRONYM-style datasets/forge_acronym/meshes/
+dataset_name: forge_acronym
+
+objects:
+  - category: Bushing
+    object_id: bushing_v1
+    source: stl_files/bushing.obj
+    units: meters
+
+  - category: Bracket
+    object_id: bracket_model_v1
+    source: stl_files/bracket_model.obj
+    units: meters
+
+  - category: Bracket
+    object_id: bracket_right_v1
+    source: stl_files/bracket_right.obj
+    units: millimeters
+
+mesh_processing:
+  target_faces: 20000
+  max_faces_before_simplify: 30000
+  min_extent_m: 0.005
+  max_extent_m: 0.50
+  fill_holes: true
+  make_watertight: true
+  require_watertight: false

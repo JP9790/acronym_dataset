@@ -1,0 +1,8 @@
+h5py
+pyyaml
+fast-simplification
+trimesh
+pymeshfix
+pyvista
+pybullet
+tqdm

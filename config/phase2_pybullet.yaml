@@ -1,0 +1,32 @@
+# Phase 2: PyBullet grasp generation on tabletop (CTAG gripper + forge components)
+
+dataset_root: datasets/forge_acronym
+gripper_config: grasp_eval/config/ctag2f120_gripper.yaml
+
+# Table (meters) — matches Contact-GraspNet tabletop scale
+table:
+  size_xyz: [1.0, 1.2, 0.02]
+  z_center: -0.01
+
+# Grasp sampling per object mesh (centered object frame for H5)
+sampling:
+  num_surface_points: 800
+  num_candidates: 3000
+  min_successful_grasps: 200
+  max_saved_grasps: 2000
+  approach_tilt_max_deg: 35
+  inplane_rot_steps: 8
+  pre_grasp_offset_m: 0.06
+
+# PyBullet success criteria
+simulation:
+  lift_distance_m: 0.08
+  lift_success_delta_m: 0.02
+  settle_steps: 120
+  grasp_hold_steps: 60
+  lift_steps: 80
+  gui: false
+
+# H5 output
+h5:
+  scale: 1.0
